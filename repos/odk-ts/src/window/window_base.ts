@@ -34,6 +34,17 @@ function optionsHostWindow(): Window {
   return overwolf.windows.getMainWindow() || window;
 }
 
+// Windows need overwolf.windows2, which older Overwolf clients don't provide.
+// Fail with a clear error instead of a TypeError further in.
+function assertWindowsApiAvailable(): void {
+  if (typeof overwolf.windows2?.create !== 'function') {
+    throw new Error(
+      'odk-ts windows need overwolf.windows2, which this Overwolf client ' +
+      'does not provide. Please update Overwolf to the latest version.'
+    );
+  }
+}
+
 declare global {
   interface Window {
     /**
@@ -80,6 +91,8 @@ export abstract class WindowBase extends EventEmitter {
    */
   constructor(options: Options | null, id: string | null) {
     super();
+
+    assertWindowsApiAvailable();
 
     this.setDefaultOption(options);
 

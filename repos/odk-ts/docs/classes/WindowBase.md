@@ -6,7 +6,7 @@
 
 # Abstract Class: WindowBase
 
-Defined in: [window/window\_base.ts:41](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L41)
+Defined in: [window/window\_base.ts:59](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L59)
 
 ## Extends
 
@@ -23,7 +23,7 @@ Defined in: [window/window\_base.ts:41](https://github.com/overwolf/odk-ts-monor
 
 > **new WindowBase**(`options`, `id`): `WindowBase`
 
-Defined in: [window/window\_base.ts:74](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L74)
+Defined in: [window/window\_base.ts:92](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L92)
 
 WindowBase C'tor
 
@@ -72,7 +72,7 @@ it's a Map data structure(key-value), the key is event type, and the value is ev
 
 > **get** **desktopOnly**(): `boolean`
 
-Defined in: [window/window\_base.ts:804](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L804)
+Defined in: [window/window\_base.ts:824](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L824)
 
 ##### Returns
 
@@ -86,7 +86,7 @@ Defined in: [window/window\_base.ts:804](https://github.com/overwolf/odk-ts-mono
 
 > **get** **isDesktopWindow**(): `boolean`
 
-Defined in: [window/window\_base.ts:809](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L809)
+Defined in: [window/window\_base.ts:829](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L829)
 
 ##### Returns
 
@@ -98,7 +98,7 @@ Defined in: [window/window\_base.ts:809](https://github.com/overwolf/odk-ts-mono
 
 > **anchor**(`dock`, `marginOptions`): `Promise`\<`void`\>
 
-Defined in: [window/window\_base.ts:603](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L603)
+Defined in: [window/window\_base.ts:623](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L623)
 
 Anchors the window to the specified edge of the monitor with margin options.
 
@@ -134,7 +134,7 @@ Error if anchoring fails.
 
 > **assureCreated**(): `Promise`\<`void`\>
 
-Defined in: [window/window\_base.ts:117](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L117)
+Defined in: [window/window\_base.ts:137](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L137)
 
 Ensures that the window has been created.
 
@@ -152,7 +152,7 @@ Error if the window is closed or not created.
 
 > **bringToFront**(): `Promise`\<`void`\>
 
-Defined in: [window/window\_base.ts:186](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L186)
+Defined in: [window/window\_base.ts:206](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L206)
 
 Brings the window to the front without focusing it.
 
@@ -170,7 +170,7 @@ Error if the operation fails.
 
 > **bringToFrontWithFocus**(): `Promise`\<`void`\>
 
-Defined in: [window/window\_base.ts:204](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L204)
+Defined in: [window/window\_base.ts:224](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L224)
 
 Brings the window to the front and focuses it.
 
@@ -188,7 +188,7 @@ Error if the operation fails.
 
 > **center**(): `Promise`\<`boolean`\>
 
-Defined in: [window/window\_base.ts:223](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L223)
+Defined in: [window/window\_base.ts:243](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L243)
 
 Centers the window on its current monitor.
 
@@ -208,7 +208,7 @@ Error if centering fails.
 
 > **centerOnMonitor**(`monitor`): `Promise`\<`boolean`\>
 
-Defined in: [window/window\_base.ts:245](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L245)
+Defined in: [window/window\_base.ts:265](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L265)
 
 Centers the window on the specified monitor.
 
@@ -236,7 +236,7 @@ Error if centering fails.
 
 > **close**(): `Promise`\<`void`\>
 
-Defined in: [window/window\_base.ts:377](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L377)
+Defined in: [window/window\_base.ts:397](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L397)
 
 Closes the window.
 
@@ -292,7 +292,7 @@ is it an once event?
 
 > **dock**(`dock`, `margin?`, `monitor?`): `Promise`\<`boolean`\>
 
-Defined in: [window/window\_base.ts:567](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L567)
+Defined in: [window/window\_base.ts:587](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L587)
 
 Docks the window to the specified edge of the monitor.
 
@@ -336,7 +336,7 @@ Error if docking fails.
 
 > **dragResize**(`edge`): `Promise`\<`boolean`\>
 
-Defined in: [window/window\_base.ts:696](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L696)
+Defined in: [window/window\_base.ts:716](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L716)
 
 Starts resizing the window by dragging.
 
@@ -403,7 +403,7 @@ const emitter = new EventEmitter();
 
 > **getBounds**(): `Promise`\<[`Rectangle`](../interfaces/Rectangle.md)\>
 
-Defined in: [window/window\_base.ts:637](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L637)
+Defined in: [window/window\_base.ts:657](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L657)
 
 Gets the bounds of the window.
 
@@ -457,7 +457,7 @@ const emitter = new EventEmitter();
 
 > **getWindowSize**(): `Promise`\<[`Size`](../interfaces/Size.md)\>
 
-Defined in: [window/window\_base.ts:771](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L771)
+Defined in: [window/window\_base.ts:791](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L791)
 
 Gets the effective size of the window, taking into account DPI scaling and AutoDPI settings.
 
@@ -473,7 +473,7 @@ The effective `Size` (`width` and `height`) of the window.
 
 > **getWindowSizeOnMonitor**(`monitor`): `Promise`\<[`Size`](../interfaces/Size.md)\>
 
-Defined in: [window/window\_base.ts:788](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L788)
+Defined in: [window/window\_base.ts:808](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L808)
 
 Gets the effective size of the window on the specified monitor, taking into account DPI scaling and AutoDPI settings.
 
@@ -501,7 +501,7 @@ If the monitor is not provided or does not have a `dpiScale`, this method falls 
 
 > **getWindowState**(): `Promise`\<[`WindowState`](../enumerations/WindowState.md)\>
 
-Defined in: [window/window\_base.ts:747](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L747)
+Defined in: [window/window\_base.ts:767](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L767)
 
 Gets the current state of the window.
 
@@ -521,7 +521,7 @@ Error if getting the window state fails.
 
 > **getWindowStyles**(): [`WindowStyle`](../enumerations/WindowStyle.md)[]
 
-Defined in: [window/window\_base.ts:329](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L329)
+Defined in: [window/window\_base.ts:349](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L349)
 
 Returns the window styles currently applied via [setWindowStyle](#setwindowstyle).
 
@@ -578,7 +578,7 @@ const emitter = new EventEmitter();
 
 > **hasWindowStyle**(`style`): `boolean`
 
-Defined in: [window/window\_base.ts:339](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L339)
+Defined in: [window/window\_base.ts:359](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L359)
 
 Returns `true` if the given window style is currently applied.
 
@@ -600,7 +600,7 @@ The style to check.
 
 > **hide**(): `Promise`\<`void`\>
 
-Defined in: [window/window\_base.ts:419](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L419)
+Defined in: [window/window\_base.ts:439](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L439)
 
 Hides the window.
 
@@ -618,7 +618,7 @@ Error if hiding the window fails.
 
 > **Id**(): `string`
 
-Defined in: [window/window\_base.ts:107](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L107)
+Defined in: [window/window\_base.ts:127](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L127)
 
 Gets the window ID.
 
@@ -634,7 +634,7 @@ The window ID(string).
 
 > **isOpen**(): `Promise`\<`boolean`\>
 
-Defined in: [window/window\_base.ts:722](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L722)
+Defined in: [window/window\_base.ts:742](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L742)
 
 Checks if the window is open.
 
@@ -706,7 +706,7 @@ event type
 
 > **loadUrl**(`url`): `Promise`\<`boolean`\>
 
-Defined in: [window/window\_base.ts:139](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L139)
+Defined in: [window/window\_base.ts:159](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L159)
 
 Loads the specified URL into the window.
 
@@ -734,7 +734,7 @@ Error if the URL loading fails.
 
 > **maximize**(): `Promise`\<`void`\>
 
-Defined in: [window/window\_base.ts:455](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L455)
+Defined in: [window/window\_base.ts:475](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L475)
 
 Maximizes the window.
 
@@ -752,7 +752,7 @@ Error if maximizing the window fails.
 
 > **minimize**(): `Promise`\<`void`\>
 
-Defined in: [window/window\_base.ts:437](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L437)
+Defined in: [window/window\_base.ts:457](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L457)
 
 Minimizes the window.
 
@@ -770,7 +770,7 @@ Error if minimizing the window fails.
 
 > **move**(): `Promise`\<`boolean`\>
 
-Defined in: [window/window\_base.ts:675](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L675)
+Defined in: [window/window\_base.ts:695](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L695)
 
 Starts dragging the window.
 
@@ -790,7 +790,7 @@ Error if starting dragging fails.
 
 > **mute**(`mute`, `all?`): `Promise`\<`void`\>
 
-Defined in: [window/window\_base.ts:351](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L351)
+Defined in: [window/window\_base.ts:371](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L371)
 
 Set current window Mute state/ mute all windows.
 
@@ -897,7 +897,7 @@ const emitter = new EventEmitter();
 
 > **on**(`event`, `listener`): `any`
 
-Defined in: [window/window\_base.ts:1439](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L1439)
+Defined in: [window/window\_base.ts:1459](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L1459)
 
 resized
 
@@ -923,7 +923,7 @@ resized
 
 > **on**(`event`, `listener`): `any`
 
-Defined in: [window/window\_base.ts:1453](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L1453)
+Defined in: [window/window\_base.ts:1473](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L1473)
 
 Moved
 
@@ -949,7 +949,7 @@ Moved
 
 > **on**(`event`, `listener`): `any`
 
-Defined in: [window/window\_base.ts:1467](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L1467)
+Defined in: [window/window\_base.ts:1487](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L1487)
 
 Fired when monitor properties change.
 
@@ -975,7 +975,7 @@ Fired when monitor properties change.
 
 > **on**(`event`, `listener`): `any`
 
-Defined in: [window/window\_base.ts:1475](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L1475)
+Defined in: [window/window\_base.ts:1495](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L1495)
 
 minimized
 
@@ -1001,7 +1001,7 @@ minimized
 
 > **on**(`event`, `listener`): `any`
 
-Defined in: [window/window\_base.ts:1493](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L1493)
+Defined in: [window/window\_base.ts:1513](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L1513)
 
 hide
 
@@ -1027,7 +1027,7 @@ hide
 
 > **on**(`event`, `listener`): `any`
 
-Defined in: [window/window\_base.ts:1511](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L1511)
+Defined in: [window/window\_base.ts:1531](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L1531)
 
 maximized
 
@@ -1053,7 +1053,7 @@ maximized
 
 > **on**(`event`, `listener`): `any`
 
-Defined in: [window/window\_base.ts:1529](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L1529)
+Defined in: [window/window\_base.ts:1549](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L1549)
 
 restore
 
@@ -1079,7 +1079,7 @@ restore
 
 > **on**(`event`, `listener`): `any`
 
-Defined in: [window/window\_base.ts:1547](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L1547)
+Defined in: [window/window\_base.ts:1567](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L1567)
 
 show
 
@@ -1105,7 +1105,7 @@ show
 
 > **on**(`event`, `listener`): `any`
 
-Defined in: [window/window\_base.ts:1565](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L1565)
+Defined in: [window/window\_base.ts:1585](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L1585)
 
 closed
 
@@ -1131,7 +1131,7 @@ closed
 
 > **on**(`event`, `listener`): `any`
 
-Defined in: [window/window\_base.ts:1570](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L1570)
+Defined in: [window/window\_base.ts:1590](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L1590)
 
 Fail to load window url
 
@@ -1159,7 +1159,7 @@ Fail to load window url
 
 > **once**(`event`, `listener`): `any`
 
-Defined in: [window/window\_base.ts:1579](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L1579)
+Defined in: [window/window\_base.ts:1599](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L1599)
 
 Window is ready to shown
 
@@ -1187,7 +1187,7 @@ Window is ready to shown
 
 > **removeWindowStyle**(`style`): `Promise`\<`void`\>
 
-Defined in: [window/window\_base.ts:304](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L304)
+Defined in: [window/window\_base.ts:324](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L324)
 
 Removes an in-game window style from the window.
 
@@ -1213,7 +1213,7 @@ Error if removing the style fails.
 
 > **restore**(): `Promise`\<`void`\>
 
-Defined in: [window/window\_base.ts:473](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L473)
+Defined in: [window/window\_base.ts:493](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L493)
 
 Restores the window.
 
@@ -1231,7 +1231,7 @@ Error if restoring the window fails.
 
 > **setBounds**(`rect`): `Promise`\<`boolean`\>
 
-Defined in: [window/window\_base.ts:520](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L520)
+Defined in: [window/window\_base.ts:540](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L540)
 
 Sets the bounds of the window(position and size).
 
@@ -1259,7 +1259,7 @@ Error if setting the bounds fails.
 
 > **setPosition**(`point`): `Promise`\<`boolean`\>
 
-Defined in: [window/window\_base.ts:496](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L496)
+Defined in: [window/window\_base.ts:516](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L516)
 
 Sets the position of the window.
 
@@ -1287,7 +1287,7 @@ Error if setting the position fails.
 
 > **setSize**(`size`): `Promise`\<`boolean`\>
 
-Defined in: [window/window\_base.ts:508](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L508)
+Defined in: [window/window\_base.ts:528](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L528)
 
 Sets the size of the window.
 
@@ -1315,7 +1315,7 @@ Error if setting the size fails.
 
 > **setTopmost**(`isTopmost`): `Promise`\<`void`\>
 
-Defined in: [window/window\_base.ts:168](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L168)
+Defined in: [window/window\_base.ts:188](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L188)
 
 Sets or unsets the window as topmost.
 
@@ -1341,7 +1341,7 @@ Error if the operation fails.
 
 > **setWindowStyle**(`style`): `Promise`\<`void`\>
 
-Defined in: [window/window\_base.ts:279](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L279)
+Defined in: [window/window\_base.ts:299](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L299)
 
 Adds an in-game window style to the window.
 
@@ -1367,7 +1367,7 @@ Error if setting the style fails.
 
 > **show**(): `Promise`\<`boolean`\>
 
-Defined in: [window/window\_base.ts:396](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L396)
+Defined in: [window/window\_base.ts:416](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L416)
 
 Shows the window.
 
@@ -1387,7 +1387,7 @@ Error if showing the window fails.
 
 > `abstract` **type**(): [`WindowType`](../enumerations/WindowType.md)
 
-Defined in: [window/window\_base.ts:94](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L94)
+Defined in: [window/window\_base.ts:114](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L114)
 
 #### Returns
 
@@ -1399,7 +1399,7 @@ Defined in: [window/window\_base.ts:94](https://github.com/overwolf/odk-ts-monor
 
 > **zoom**(`factor`): `Promise`\<`void`\>
 
-Defined in: [window/window\_base.ts:266](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L266)
+Defined in: [window/window\_base.ts:286](https://github.com/overwolf/odk-ts-monorepo/blob/main/repos/odk-ts/src/window/window_base.ts#L286)
 
 Sets the zoom factor for the window.
 
