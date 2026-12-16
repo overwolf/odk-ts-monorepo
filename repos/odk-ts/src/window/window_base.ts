@@ -27,6 +27,13 @@ import { isOverwolfVersionBelow } from '../utils/version';
 // back to applying the InputPassThrough window style manually.
 const INPUT_PASS_THROUGH_NATIVE_VERSION = '0.304.0.8';
 
+// The window that holds the options of every window the app created.
+// getMainWindow() can come back empty on some Overwolf clients. Fall back to
+// this page's own window rather than throw, so the window still opens.
+function optionsHostWindow(): Window {
+  return overwolf.windows.getMainWindow() || window;
+}
+
 declare global {
   interface Window {
     /**
@@ -994,7 +1001,7 @@ export abstract class WindowBase extends EventEmitter {
       throw new Error('Window already created');
     }
 
-    this.backgroundWindow = overwolf.windows.getMainWindow();
+    this.backgroundWindow = optionsHostWindow();
 
     this.creationPromise = new Promise((resolve, reject) => {
       if (windowId != null) {
@@ -1245,8 +1252,7 @@ export abstract class WindowBase extends EventEmitter {
 
   // ---------------------------------------------------------------------------
   private saveWindowOptions(options: WindowRuntimeOptions, id: string): void {
-    this.backgroundWindow =
-      this.backgroundWindow || overwolf.windows.getMainWindow();
+    this.backgroundWindow = this.backgroundWindow || optionsHostWindow();
 
     // saving odk window using background window (cross window)
     if (this.backgroundWindow.___odkinternal___ === undefined) {
@@ -1263,15 +1269,16 @@ export abstract class WindowBase extends EventEmitter {
   // read existing open window options from background window
   private readWindowOptions(id: string): void {
     // make sure background sync window is assigned
-    this.backgroundWindow =
-      this.backgroundWindow || overwolf.windows.getMainWindow();
+    this.backgroundWindow = this.backgroundWindow || optionsHostWindow();
 
     // A window odk-ts did not create has nothing saved here - a window
     // declared in the manifest, or one created through overwolf.windows2
     // directly. Fall back to an empty bag rather than leaving this undefined,
     // so callers that assign into it (anchor) don't throw on a valid window.
+    // The store itself is missing when this page created nothing yet and the
+    // main window lookup came back empty.
     this.options =
-      this.backgroundWindow.___odkinternal___[id] ??
+      this.backgroundWindow.___odkinternal___?.[id] ??
       ({} as WindowRuntimeOptions);
 
     this.logger.debug(
