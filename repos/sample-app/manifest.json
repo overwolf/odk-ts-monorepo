@@ -5,7 +5,7 @@
     "name": "Overwolf Development Kit (ODK) Sample App",
     "author": "Overwolf",
     "version": "0.0.1",
-    "minimum-overwolf-version": "0.102.213.0",
+    "minimum-overwolf-version": "0.280.0.1",
     "description": "Basic sample app demonstrating dynamic window management using odk-ts.",
     "icon": "assets/IconMouseNormal.png",
     "icon_gray": "assets/IconMouseOver.png",
