@@ -26,6 +26,13 @@ This module requires **Node 22.0.0 or later**.
 npm install @overwolf/odk-ts
 ```
 
+### Overwolf client version
+
+At runtime, windows need **Overwolf 0.280.0.1 or later**. Older clients don't
+expose `overwolf.windows2` by default, and creating a window there throws an
+error that says so. Set `minimum-overwolf-version` in your app's manifest to at
+least `0.280.0.1` so those clients don't run your app.
+
 ### Imports
 
 Everything public is exported from the package root&mdash;classes, option
